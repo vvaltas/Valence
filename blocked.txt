@@ -1,0 +1,49 @@
+# Names the leaderboard will not show. Restart server.py after a change.
+# word    blocked anywhere in a name, also as w0rd, wooord and w.o.r.d
+# =word   blocked only as a word of its own
+# +word   always fine, although it contains a blocked one
+fuck
+shit
+cunt
+bitch
+whore
+asshole
+pussy
+penis
+dildo
+jizz
+wanker
+nigger
+nigga
+faggot
+tranny
+retard
+wetback
+hitler
+1488
+=fck
+=fag
+=fags
+=cock
+=cocks
+=cum
+=slut
+=sluts
+=porn
+=porno
+=rape
+=rapist
+=nazi
+=nazis
+=kkk
+=kys
+=coon
+=chink
+=spic
+=paki
+=gook
++shita
++yoshito
++scunthorpe
++pussycat
++penistone

@@ -1,0 +1,4 @@
+# The leaderboard belongs to the server it runs on
+scores.db*
+__pycache__/
+.claude/
